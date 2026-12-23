@@ -86,4 +86,4 @@ I may update this policy if the game or the law changes. The latest version will
 
 ## Contact
 
-Questions or requests about privacy: **t.s.g.busscher@gmail.com**
+Questions or requests about privacy: **t.s.g.busscher+zoodice@gmail.com**
