@@ -2,7 +2,7 @@
 
 **Effective date:** December 23, 2026
 
-This policy explains what happens to your data when you play **ZooDice** (the "game") on Android or iOS. ZooDice is made by Busscher16 ("I", "me"), an independent developer.
+This policy explains what happens to your data when you play **ZooDice** (the "game") on Android or iOS. ZooDice is made by T.S.G. Busscher ("I", "me"), an independent developer.
 
 ## The short version
 
@@ -86,4 +86,4 @@ I may update this policy if the game or the law changes. The latest version will
 
 ## Contact
 
-Questions or requests about privacy: **[YOUR CONTACT EMAIL]**
+Questions or requests about privacy: **t.s.g.busscher@gmail.com**
